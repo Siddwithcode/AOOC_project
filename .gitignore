@@ -1,0 +1,115 @@
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.orig
+release.properties
+.flattened-pom.xml
+
+# Compiled class files
+*.class
+
+# Log files
+*.log
+logs/
+
+# Package files
+*.jar
+*.war
+*.nar
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# IDE - IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# IDE - Eclipse
+.classpath
+.project
+.settings/
+bin/
+.sts4-cache/
+
+# IDE - VS Code
+.vscode/
+*.code-workspace
+
+# IDE - NetBeans
+nbproject/
+.nb-gradle/
+build/
+dist/
+nbdistrib/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+*.swp
+*.swo
+*~
+
+# Windows
+Thumbs.db
+Desktop.ini
+*.lnk
+
+# Linux
+.directory
+
+# Gradle (if used)
+.gradle/
+gradle/
+gradlew
+gradlew.bat
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Runtime data
+.cache/
+temp/
+tmp/
+
+# Node (if any frontend is added)
+node_modules/
+npm-debug.log
+package-lock.json
+
+# Database (if local MongoDB)
+data/
+*.db
+*.sqlite
+
+# OS specific
+.vscode/settings.json
+.DS_Store
+
+# Backup files
+*.backup
+*.bak
+*.swp
+*.tmp
+
+# Test coverage
+.coverage/
+coverage.xml
+*.gcov
+
+# Maven wrapper
+.mvn/wrapper/maven-wrapper.jar
+.mvn/wrapper/maven-wrapper.properties
+
+# Custom
+config.properties.local
+*.properties.local
+secrets/
